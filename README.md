@@ -1,4 +1,4 @@
-## Current working repo for my stores Lotus58 wireless
+## Current working repo for my stores Lotus58 wireless.
 <img width="5328" height="4000" alt="main" src="https://github.com/user-attachments/assets/044b470a-71b0-4f64-8623-25ccdb668007" />
 
 
